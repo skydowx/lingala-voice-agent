@@ -1,0 +1,250 @@
+{
+  "source": "live WebRTC, synthetic caller, gladia STT, gemini TTS",
+  "outcome": "completed",
+  "consent": true,
+  "adult": true,
+  "transcript": [
+    {
+      "id": 1,
+      "phase": "consent",
+      "status": "complete",
+      "ms": {
+        "tts": 4392
+      },
+      "agent": {
+        "planned_text": "Mbote! Nazali mosungi ya ordinatɛrɛ. Tolingi koyeba makanisi na yo na ntina ya mangwele. Tokokoma mpe kobomba biyano na yo. Okoki kotika na ntango nyonso. Ondimi kosolola na ngai?",
+        "at_ms": 7571
+      },
+      "tts_request_ms": 3118
+    },
+    {
+      "id": 2,
+      "phase": "consent",
+      "status": "complete",
+      "ms": {
+        "stt": 667,
+        "tts": 2005,
+        "voice_to_voice": 1220
+      },
+      "caller": {
+        "at_ms": 25643,
+        "text": "Oui, je consens."
+      },
+      "speech_end_ms": 24463,
+      "stt_segments": 1,
+      "stt_final_ms": 25130,
+      "agent": {
+        "planned_text": "Ozali na mbula zomi na mwambe to koleka?",
+        "at_ms": 25683
+      },
+      "tts_prepared": true,
+      "tts_request_ms": 7546
+    },
+    {
+      "id": 3,
+      "phase": "age",
+      "status": "complete",
+      "ms": {
+        "stt": 661,
+        "tts": 2466,
+        "voice_to_voice": 1226
+      },
+      "caller": {
+        "at_ms": 31105,
+        "text": "J'ai 24 ans."
+      },
+      "speech_end_ms": 29925,
+      "stt_segments": 1,
+      "stt_final_ms": 30586,
+      "agent": {
+        "planned_text": "Ntango oyoki liloba mangwele, nini eyaka na makanisi na yo?",
+        "at_ms": 31151
+      },
+      "tts_prepared": true,
+      "tts_request_ms": 25647
+    },
+    {
+      "id": 4,
+      "phase": "perception",
+      "status": "interrupted",
+      "ms": {
+        "stt": 742,
+        "voice_to_voice": 1228,
+        "llm": 706
+      },
+      "caller": {
+        "at_ms": 40684,
+        "text": "ezali na mitungisi impona mangwele."
+      },
+      "speech_end_ms": 39503,
+      "stt_segments": 1,
+      "stt_final_ms": 40245,
+      "topic": "concern",
+      "route": "explicit_cue",
+      "agent": {
+        "planned_text": "Okoki koyebisa ngai makambo mosusu mpo na mitungisi yango?",
+        "at_ms": 40731
+      },
+      "tts_cached": true,
+      "llm_request_ms": 40691,
+      "llm_model": "gemini-4-live",
+      "live_connection": 1,
+      "live_early_label": true,
+      "answer_topic": "concern",
+      "interrupt_to_quiet_ms": 518
+    },
+    {
+      "id": 5,
+      "phase": "probe",
+      "status": "complete",
+      "ms": {
+        "stt": 728,
+        "voice_to_voice": 847,
+        "llm": 545
+      },
+      "caller": {
+        "at_ms": 46345,
+        "text": "Non, je voulais dire le trajet. centre ya santé Zalimossika."
+      },
+      "speech_end_ms": 45544,
+      "stt_segments": 1,
+      "stt_final_ms": 46272,
+      "corrects": 4,
+      "topic": "travel",
+      "route": "explicit_cue",
+      "agent": {
+        "planned_text": "Nzela ya kokende na centre ya santé ezali ndenge nini mpo na yo?",
+        "at_ms": 46391
+      },
+      "tts_cached": true,
+      "llm_request_ms": 46353,
+      "llm_model": "gemini-4-live",
+      "live_connection": 1,
+      "live_early_label": true,
+      "answer_topic": "travel"
+    },
+    {
+      "id": 6,
+      "phase": "probe",
+      "status": "complete",
+      "ms": {
+        "stt": 860,
+        "tts": 2158,
+        "voice_to_voice": 906,
+        "llm": 586
+      },
+      "caller": {
+        "at_ms": 54245,
+        "text": "Nassengheli Kozwa, bisi mi bale."
+      },
+      "speech_end_ms": 53385,
+      "stt_segments": 1,
+      "stt_final_ms": 54245,
+      "route": "fixed",
+      "agent": {
+        "planned_text": "Nini esali ete ozala na makanisi wana mpo na mangwele?",
+        "at_ms": 54291
+      },
+      "tts_prepared": true,
+      "tts_request_ms": 40689,
+      "llm_request_ms": 54253,
+      "llm_model": "gemini-4-live",
+      "live_connection": 1,
+      "live_early_label": true,
+      "answer_topic": "travel",
+      "topic": "travel"
+    },
+    {
+      "id": 7,
+      "phase": "influences",
+      "status": "complete",
+      "ms": {
+        "stt": 783,
+        "voice_to_voice": 846,
+        "llm": 640
+      },
+      "caller": {
+        "at_ms": 61326,
+        "text": "Makanisi, libota ngay."
+      },
+      "speech_end_ms": 60525,
+      "stt_segments": 1,
+      "stt_final_ms": 61308,
+      "topic": "family",
+      "route": "explicit_cue",
+      "agent": {
+        "planned_text": "Libota na yo elobaka nini mpo na mangwele?",
+        "at_ms": 61371
+      },
+      "tts_cached": true,
+      "llm_request_ms": 61332,
+      "llm_model": "gemini-4-live",
+      "live_connection": 1,
+      "live_early_label": true,
+      "answer_topic": "family"
+    },
+    {
+      "id": 8,
+      "phase": "detail",
+      "status": "complete",
+      "ms": {
+        "stt": 850,
+        "tts": 2587,
+        "voice_to_voice": 966
+      },
+      "caller": {
+        "at_ms": 67647,
+        "text": "bisi Natunamonganga"
+      },
+      "speech_end_ms": 66726,
+      "stt_segments": 1,
+      "stt_final_ms": 67576,
+      "agent": {
+        "planned_text": "Matɔndi mingi mpo na ntango na yo. Lekisá mokolo malamu!",
+        "at_ms": 67692
+      },
+      "tts_prepared": true,
+      "tts_request_ms": 54249
+    }
+  ],
+  "answers": {
+    "perception": {
+      "turn_id": 5,
+      "text": "Non, je voulais dire le trajet. centre ya santé Zalimossika."
+    },
+    "probe": {
+      "turn_id": 6,
+      "text": "Nassengheli Kozwa, bisi mi bale."
+    },
+    "influences": {
+      "turn_id": 7,
+      "text": "Makanisi, libota ngay."
+    },
+    "detail": {
+      "turn_id": 8,
+      "text": "bisi Natunamonganga"
+    }
+  },
+  "latency_ms": {
+    "stt": {
+      "n": 6,
+      "p50": 728,
+      "p95": 860
+    },
+    "llm": {
+      "n": 3,
+      "p50": 586,
+      "p95": 640
+    },
+    "tts": {
+      "n": 5,
+      "p50": 2466,
+      "p95": 4392
+    },
+    "voice_to_voice": {
+      "n": 6,
+      "p50": 906,
+      "p95": 1226
+    }
+  }
+}

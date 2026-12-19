@@ -1,0 +1,14 @@
+name: Interview checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest -q
+      - run: python3 -m benchmarks.score_overlap
+      - run: docker build -t interview-test .
+      - run: docker run --rm --network none interview-test python -m tests

@@ -1,0 +1,154 @@
+[
+  {
+    "queued_ms": 9219,
+    "clip_ms": 3530,
+    "block": "pause",
+    "position": 0,
+    "slot": 0,
+    "model": "gemini-4-live",
+    "audio_sha256": "d523edb1b9400ad9bf2825cb874061bd68ff348ecede70a70d0e9681f5077268",
+    "expected": "travel",
+    "turn": {
+      "id": 2,
+      "phase": "perception",
+      "status": "complete",
+      "ms": {
+        "stt": 691,
+        "llm": 834,
+        "voice_to_voice": 1676
+      },
+      "caller": {
+        "at_ms": 13686,
+        "text": "Ce n'est pas le prix. C'est le trajet qui est difficile. Mponganga"
+      },
+      "speech_end_ms": 12885,
+      "stt_segments": 2,
+      "route": "model",
+      "llm_request_ms": 13686,
+      "llm_model": "gemini-4-live",
+      "live_connection": 1,
+      "live_early_label": true,
+      "model_topic": "travel",
+      "topic": "travel",
+      "agent": {
+        "planned_text": "Nzela ya kokende na centre ya santé ezali ndenge nini mpo na yo?",
+        "at_ms": 14561
+      },
+      "tts_cached": true
+    }
+  },
+  {
+    "queued_ms": 20848,
+    "clip_ms": 4620,
+    "block": "pause",
+    "position": 1,
+    "slot": 0,
+    "model": "gemini-4-live",
+    "audio_sha256": "4661fc6c754cf58b25ce8c6b15ec976a2042840908bd50815f2c2593c88cbc1c",
+    "expected": "cost",
+    "turn": {
+      "id": 3,
+      "phase": "perception",
+      "status": "complete",
+      "ms": {
+        "stt": 626,
+        "llm": 715,
+        "voice_to_voice": 1568
+      },
+      "caller": {
+        "at_ms": 26166,
+        "text": "le trajet est ali facile. Mais le prix est trop élevé pour moi."
+      },
+      "speech_end_ms": 25365,
+      "stt_segments": 2,
+      "route": "model",
+      "llm_request_ms": 26166,
+      "llm_model": "gemini-4-live",
+      "live_connection": 1,
+      "live_early_label": true,
+      "model_topic": "cost",
+      "topic": "cost",
+      "agent": {
+        "planned_text": "Okoki koyebisa ngai makambo mosusu mpo na mbongo yango?",
+        "at_ms": 26933
+      },
+      "tts_cached": true
+    }
+  },
+  {
+    "queued_ms": 31952,
+    "clip_ms": 7590,
+    "block": "pause",
+    "position": 2,
+    "slot": 0,
+    "model": "gemini-4-live",
+    "audio_sha256": "1186b6d7a49c8ec2b19d0b9177221ba517679af864dae52f699c471dd5726e48",
+    "expected": "travel",
+    "turn": {
+      "id": 4,
+      "phase": "perception",
+      "status": "complete",
+      "ms": {
+        "stt": 622,
+        "llm": 1164,
+        "voice_to_voice": 2016
+      },
+      "caller": {
+        "at_ms": 40307,
+        "text": "Nazali na mitungisi mpo na mangwele non, je voulais dire le trajet. Centre ya Santé Ezali Mosika"
+      },
+      "speech_end_ms": 39506,
+      "stt_segments": 3,
+      "route": "model",
+      "llm_request_ms": 40308,
+      "llm_model": "gemini-4-live",
+      "live_connection": 1,
+      "live_early_label": true,
+      "model_topic": "travel",
+      "topic": "travel",
+      "agent": {
+        "planned_text": "Nzela ya kokende na centre ya santé ezali ndenge nini mpo na yo?",
+        "at_ms": 41522
+      },
+      "tts_cached": true
+    }
+  },
+  {
+    "queued_ms": 47812,
+    "clip_ms": 7890,
+    "block": "pause",
+    "position": 3,
+    "slot": 0,
+    "model": "gemini-4-live",
+    "audio_sha256": "b99e43254547b0baf4825002eabe855b68c71aa6f517bf81cb580857dc944dd1",
+    "expected": "travel",
+    "turn": {
+      "id": 5,
+      "phase": "perception",
+      "status": "complete",
+      "ms": {
+        "stt": 643,
+        "llm": 636,
+        "voice_to_voice": 1487
+      },
+      "caller": {
+        "at_ms": 56466,
+        "text": "Nazali na mitungisi mpona mangwele non, je voulais dire le trajet. Centre ya Santé Ezali Mosika"
+      },
+      "speech_end_ms": 55666,
+      "stt_segments": 3,
+      "route": "model",
+      "llm_request_ms": 56467,
+      "llm_model": "gemini-4-live",
+      "live_connection": 1,
+      "live_early_label": true,
+      "model_topic": "travel",
+      "topic": "travel",
+      "agent": {
+        "planned_text": "Nzela ya kokende na centre ya santé ezali ndenge nini mpo na yo?",
+        "at_ms": 57153
+      },
+      "tts_cached": true
+    }
+  }
+]

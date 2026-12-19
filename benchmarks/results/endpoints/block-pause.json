@@ -1,0 +1,153 @@
+[
+  {
+    "queued_ms": 7597,
+    "clip_ms": 3530,
+    "block": "pause",
+    "position": 0,
+    "slot": 0,
+    "model": "gemini-4-live",
+    "audio_sha256": "d523edb1b9400ad9bf2825cb874061bd68ff348ecede70a70d0e9681f5077268",
+    "expected": "travel",
+    "turn": {
+      "id": 2,
+      "phase": "perception",
+      "status": "complete",
+      "ms": {
+        "stt": 956,
+        "llm": 689,
+        "voice_to_voice": 1695
+      },
+      "caller": {
+        "at_ms": 12219,
+        "text": "Ce n'est pas le prix. C'est le trajet qui est difficile. Mponganga."
+      },
+      "speech_end_ms": 11259,
+      "stt_segments": 2,
+      "route": "model",
+      "llm_request_ms": 12220,
+      "llm_model": "gemini-4-live",
+      "live_connection": 1,
+      "live_early_label": true,
+      "model_topic": "travel",
+      "topic": "travel",
+      "agent": {
+        "planned_text": "Nzela ya kokende na centre ya santé ezali ndenge nini mpo na yo?",
+        "at_ms": 12954
+      },
+      "tts_cached": true
+    }
+  },
+  {
+    "queued_ms": 19246,
+    "clip_ms": 4620,
+    "block": "pause",
+    "position": 1,
+    "slot": 0,
+    "model": "gemini-4-live",
+    "audio_sha256": "4661fc6c754cf58b25ce8c6b15ec976a2042840908bd50815f2c2593c88cbc1c",
+    "expected": "cost",
+    "turn": {
+      "id": 3,
+      "phase": "perception",
+      "status": "complete",
+      "ms": {
+        "stt": 924,
+        "voice_to_voice": 6005
+      },
+      "caller": {
+        "at_ms": 24739,
+        "text": "Le trajet est ali facile. Mais le prix est trop élevé pour moi."
+      },
+      "speech_end_ms": 23779,
+      "stt_segments": 2,
+      "route": "model",
+      "llm_request_ms": 24740,
+      "llm_model": "gemini-4-live",
+      "live_connection": 1,
+      "fallback": true,
+      "model_topic": null,
+      "topic": "other",
+      "agent": {
+        "planned_text": "Okoki koyebisa ngai makambo mosusu na ntina na yango?",
+        "at_ms": 29784
+      },
+      "tts_cached": true
+    }
+  },
+  {
+    "queued_ms": 34406,
+    "clip_ms": 7590,
+    "block": "pause",
+    "position": 2,
+    "slot": 0,
+    "model": "gemini-4-live",
+    "audio_sha256": "1186b6d7a49c8ec2b19d0b9177221ba517679af864dae52f699c471dd5726e48",
+    "expected": "travel",
+    "turn": {
+      "id": 4,
+      "phase": "perception",
+      "status": "complete",
+      "ms": {
+        "stt": 956,
+        "llm": 870,
+        "voice_to_voice": 2685
+      },
+      "caller": {
+        "at_ms": 42940,
+        "text": "Nazali na mitungisi mpona mangwele. Non, je voulais dire le trajet. Centre ya santé Ezali Mosika."
+      },
+      "speech_end_ms": 41980,
+      "stt_segments": 2,
+      "route": "model",
+      "llm_request_ms": 43747,
+      "llm_model": "gemini-4-live",
+      "live_connection": 2,
+      "live_early_label": true,
+      "model_topic": "travel",
+      "topic": "travel",
+      "agent": {
+        "planned_text": "Nzela ya kokende na centre ya santé ezali ndenge nini mpo na yo?",
+        "at_ms": 44665
+      },
+      "tts_cached": true
+    }
+  },
+  {
+    "queued_ms": 50948,
+    "clip_ms": 7890,
+    "block": "pause",
+    "position": 3,
+    "slot": 0,
+    "model": "gemini-4-live",
+    "audio_sha256": "b99e43254547b0baf4825002eabe855b68c71aa6f517bf81cb580857dc944dd1",
+    "expected": "travel",
+    "turn": {
+      "id": 5,
+      "phase": "perception",
+      "status": "complete",
+      "ms": {
+        "stt": 1402,
+        "llm": 1036,
+        "voice_to_voice": 2485
+      },
+      "caller": {
+        "at_ms": 60221,
+        "text": "Nazali na mitungisi mpona mangwele. Non, je voulais dire le trajet. Centre ya santé Ezali Mosika."
+      },
+      "speech_end_ms": 58819,
+      "stt_segments": 2,
+      "route": "model",
+      "llm_request_ms": 60221,
+      "llm_model": "gemini-4-live",
+      "live_connection": 2,
+      "live_early_label": true,
+      "model_topic": "travel",
+      "topic": "travel",
+      "agent": {
+        "planned_text": "Nzela ya kokende na centre ya santé ezali ndenge nini mpo na yo?",
+        "at_ms": 61304
+      },
+      "tts_cached": true
+    }
+  }
+]

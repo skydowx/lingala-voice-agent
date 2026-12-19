@@ -1,0 +1,203 @@
+{
+  "source": "live WebRTC, synthetic caller",
+  "outcome": "completed",
+  "consent": true,
+  "adult": true,
+  "transcript": [
+    {
+      "id": 1,
+      "phase": "consent",
+      "status": "complete",
+      "ms": {
+        "tts": 1526
+      },
+      "agent": {
+        "planned_text": "Mbote! Nazali mosungi ya ordinatɛrɛ. Tolingi koyeba makanisi na yo na ntina ya mangwele. Tokokoma mpe kobomba biyano na yo. Okoki kotika na ntango nyonso. Ondimi kosolola na ngai?",
+        "at_ms": 1689
+      }
+    },
+    {
+      "id": 2,
+      "phase": "consent",
+      "status": "complete",
+      "ms": {
+        "stt": 8961,
+        "tts": 897,
+        "voice_to_voice": 9912
+      },
+      "caller": {
+        "at_ms": 28278,
+        "text": "Oui, je consens."
+      },
+      "speech_end_ms": 19317,
+      "agent": {
+        "planned_text": "Ozali na mbula zomi na mwambe to koleka?",
+        "at_ms": 29229
+      }
+    },
+    {
+      "id": 3,
+      "phase": "age",
+      "status": "complete",
+      "ms": {
+        "stt": 9657,
+        "tts": 953,
+        "voice_to_voice": 10670
+      },
+      "caller": {
+        "at_ms": 43255,
+        "text": "J'ai 24 ans."
+      },
+      "speech_end_ms": 33598,
+      "agent": {
+        "planned_text": "Ntango oyoki liloba mangwele, nini eyaka na makanisi na yo?",
+        "at_ms": 44268
+      }
+    },
+    {
+      "id": 4,
+      "phase": "perception",
+      "status": "interrupted",
+      "ms": {
+        "stt": 3279,
+        "llm": 1920,
+        "tts": 750,
+        "voice_to_voice": 6001
+      },
+      "caller": {
+        "at_ms": 56077,
+        "text": "Nazali na mitungisi mpo na mangwele."
+      },
+      "speech_end_ms": 52798,
+      "topic": "concern",
+      "agent": {
+        "planned_text": "Okoki koyebisa ngai makambo mosusu mpo na mitungisi yango?",
+        "at_ms": 58799
+      },
+      "interrupt_to_quiet_ms": 522
+    },
+    {
+      "id": 5,
+      "phase": "probe",
+      "status": "complete",
+      "ms": {
+        "stt": 3419,
+        "llm": 674,
+        "tts": 1018,
+        "voice_to_voice": 5160
+      },
+      "caller": {
+        "at_ms": 67058,
+        "text": "Non, je voulais dire le trajet, centre ya santé ezali mosika."
+      },
+      "speech_end_ms": 63639,
+      "corrects": 4,
+      "topic": "travel",
+      "agent": {
+        "planned_text": "Nzela ya kokende na centre ya santé ezali ndenge nini mpo na yo?",
+        "at_ms": 68799
+      }
+    },
+    {
+      "id": 6,
+      "phase": "probe",
+      "status": "complete",
+      "ms": {
+        "stt": 4425,
+        "llm": 926,
+        "tts": 922,
+        "voice_to_voice": 6331
+      },
+      "caller": {
+        "at_ms": 80962,
+        "text": "Na sengeli kozwa bisi mibale."
+      },
+      "speech_end_ms": 76537,
+      "topic": "travel",
+      "agent": {
+        "planned_text": "Nini esali ete ozala na makanisi wana mpo na mangwele?",
+        "at_ms": 82868
+      }
+    },
+    {
+      "id": 7,
+      "phase": "influences",
+      "status": "complete",
+      "ms": {
+        "stt": 9833,
+        "llm": 3333,
+        "tts": 838,
+        "voice_to_voice": 14071
+      },
+      "caller": {
+        "at_ms": 99690,
+        "text": "Makanisi ya libota na ngai."
+      },
+      "speech_end_ms": 89857,
+      "topic": "family",
+      "agent": {
+        "planned_text": "Libota na yo elobaka nini mpo na mangwele?",
+        "at_ms": 103928
+      }
+    },
+    {
+      "id": 8,
+      "phase": "detail",
+      "status": "complete",
+      "ms": {
+        "stt": 4357,
+        "tts": 1275,
+        "voice_to_voice": 5681
+      },
+      "caller": {
+        "at_ms": 113795,
+        "text": "Balobi na tuna monganga."
+      },
+      "speech_end_ms": 109438,
+      "agent": {
+        "planned_text": "Matɔndi mingi mpo na ntango na yo. Lekisá mokolo malamu!",
+        "at_ms": 115119
+      }
+    }
+  ],
+  "answers": {
+    "perception": {
+      "turn_id": 5,
+      "text": "Non, je voulais dire le trajet, centre ya santé ezali mosika."
+    },
+    "probe": {
+      "turn_id": 6,
+      "text": "Na sengeli kozwa bisi mibale."
+    },
+    "influences": {
+      "turn_id": 7,
+      "text": "Makanisi ya libota na ngai."
+    },
+    "detail": {
+      "turn_id": 8,
+      "text": "Balobi na tuna monganga."
+    }
+  },
+  "latency_ms": {
+    "stt": {
+      "n": 6,
+      "p50": 4425,
+      "p95": 9833
+    },
+    "llm": {
+      "n": 3,
+      "p50": 926,
+      "p95": 3333
+    },
+    "tts": {
+      "n": 7,
+      "p50": 953,
+      "p95": 1526
+    },
+    "voice_to_voice": {
+      "n": 6,
+      "p50": 6331,
+      "p95": 14071
+    }
+  }
+}

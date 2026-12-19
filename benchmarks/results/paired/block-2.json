@@ -1,0 +1,278 @@
+[
+  {
+    "block": 2,
+    "position": 0,
+    "slot": 0,
+    "model": "gemini-4-live",
+    "audio_sha256": "e02d36bcefca45a222f561e233813a10e5d5623641d48aad0d187402a1cc86d5",
+    "expected": "trust",
+    "turn": {
+      "id": 2,
+      "phase": "perception",
+      "status": "complete",
+      "ms": {
+        "stt": 1475,
+        "llm": 842,
+        "voice_to_voice": 2361
+      },
+      "caller": {
+        "at_ms": 13081,
+        "text": "Naïebite. Si je peux faire confiance aux informations sur les vaccins."
+      },
+      "speech_end_ms": 11606,
+      "route": "model",
+      "llm_request_ms": 13081,
+      "llm_model": "gemini-4-live",
+      "live_connection": 1,
+      "live_early_label": true,
+      "model_topic": "trust",
+      "topic": "trust",
+      "agent": {
+        "planned_text": "Nini esalaka ete otya motema na nsango ya mangwele?",
+        "at_ms": 13967
+      },
+      "tts_cached": true
+    }
+  },
+  {
+    "block": 2,
+    "position": 0,
+    "slot": 1,
+    "model": "gemini-3.5-flash-lite",
+    "audio_sha256": "e02d36bcefca45a222f561e233813a10e5d5623641d48aad0d187402a1cc86d5",
+    "expected": "trust",
+    "turn": {
+      "id": 3,
+      "phase": "perception",
+      "status": "complete",
+      "ms": {
+        "stt": 1962,
+        "llm": 954,
+        "voice_to_voice": 2962
+      },
+      "caller": {
+        "at_ms": 23868,
+        "text": "Naïebite. Si je peux faire confiance aux informations sur les vaccins."
+      },
+      "speech_end_ms": 21906,
+      "interim_changed": true,
+      "route": "model",
+      "llm_request_ms": 23869,
+      "llm_model": "gemini-3.5-flash-lite",
+      "model_topic": "trust",
+      "topic": "trust",
+      "agent": {
+        "planned_text": "Nini esalaka ete otya motema na nsango ya mangwele?",
+        "at_ms": 24868
+      },
+      "tts_cached": true
+    }
+  },
+  {
+    "block": 2,
+    "position": 1,
+    "slot": 0,
+    "model": "gemini-3.5-flash-lite",
+    "audio_sha256": "59323f67c964237aac43758cb62f7451a1fbc931a5598472133102254f36b3e1",
+    "expected": "family",
+    "turn": {
+      "id": 4,
+      "phase": "perception",
+      "status": "complete",
+      "ms": {
+        "stt": 1180,
+        "llm": 864,
+        "voice_to_voice": 2091
+      },
+      "caller": {
+        "at_ms": 34206,
+        "text": "Ce ne sont pas les voisins, c'est surtout ma famille qui influencent Ngaï."
+      },
+      "speech_end_ms": 33026,
+      "route": "model",
+      "interim_matched": true,
+      "llm_request_ms": 34203,
+      "llm_model": "gemini-3.5-flash-lite",
+      "model_topic": "family",
+      "topic": "family",
+      "agent": {
+        "planned_text": "Libota na yo elobaka nini mpo na mangwele?",
+        "at_ms": 35117
+      },
+      "tts_cached": true
+    }
+  },
+  {
+    "block": 2,
+    "position": 1,
+    "slot": 1,
+    "model": "gemini-4-live",
+    "audio_sha256": "59323f67c964237aac43758cb62f7451a1fbc931a5598472133102254f36b3e1",
+    "expected": "family",
+    "turn": {
+      "id": 5,
+      "phase": "perception",
+      "status": "complete",
+      "ms": {
+        "stt": 1116,
+        "llm": 734,
+        "voice_to_voice": 1889
+      },
+      "caller": {
+        "at_ms": 43804,
+        "text": "Ce ne sont pas les voisins. C'est surtout ma famille qui influence Ngaï."
+      },
+      "speech_end_ms": 42688,
+      "route": "model",
+      "llm_request_ms": 43804,
+      "llm_model": "gemini-4-live",
+      "live_connection": 1,
+      "live_early_label": true,
+      "model_topic": "family",
+      "topic": "family",
+      "agent": {
+        "planned_text": "Libota na yo elobaka nini mpo na mangwele?",
+        "at_ms": 44577
+      },
+      "tts_cached": true
+    }
+  },
+  {
+    "block": 2,
+    "position": 2,
+    "slot": 0,
+    "model": "gemini-4-live",
+    "audio_sha256": "899a634ee9858a0a368e041fdc8c8a87e333de28fb48d53a2115b6a64cced375",
+    "expected": "travel",
+    "turn": {
+      "id": 6,
+      "phase": "perception",
+      "status": "complete",
+      "ms": {
+        "stt": 1639,
+        "llm": 759,
+        "voice_to_voice": 2441
+      },
+      "caller": {
+        "at_ms": 53405,
+        "text": "Ce n'est pas le prix, c'est le trajet qui est difficile. Mpongangaï."
+      },
+      "speech_end_ms": 51766,
+      "route": "model",
+      "llm_request_ms": 53405,
+      "llm_model": "gemini-4-live",
+      "live_connection": 1,
+      "live_early_label": true,
+      "model_topic": "travel",
+      "topic": "travel",
+      "agent": {
+        "planned_text": "Nzela ya kokende na centre ya santé ezali ndenge nini mpo na yo?",
+        "at_ms": 54207
+      },
+      "tts_cached": true
+    }
+  },
+  {
+    "block": 2,
+    "position": 2,
+    "slot": 1,
+    "model": "gemini-3.5-flash-lite",
+    "audio_sha256": "899a634ee9858a0a368e041fdc8c8a87e333de28fb48d53a2115b6a64cced375",
+    "expected": "travel",
+    "turn": {
+      "id": 7,
+      "phase": "perception",
+      "status": "complete",
+      "ms": {
+        "stt": 1024,
+        "llm": 1262,
+        "voice_to_voice": 2321
+      },
+      "caller": {
+        "at_ms": 64931,
+        "text": "Ce n'est pas le prix, c'est le trajet qui est difficile. Mponganga"
+      },
+      "speech_end_ms": 63907,
+      "route": "model",
+      "interim_matched": true,
+      "llm_request_ms": 64916,
+      "llm_model": "gemini-3.5-flash-lite",
+      "model_topic": "travel",
+      "topic": "travel",
+      "agent": {
+        "planned_text": "Nzela ya kokende na centre ya santé ezali ndenge nini mpo na yo?",
+        "at_ms": 66228
+      },
+      "tts_cached": true
+    }
+  },
+  {
+    "block": 2,
+    "position": 3,
+    "slot": 0,
+    "model": "gemini-3.5-flash-lite",
+    "audio_sha256": "7d6668c5d03faaef4e4331066d9b7c4b6d5dd6aacf7ab339c7095e002f84533b",
+    "expected": "cost",
+    "turn": {
+      "id": 8,
+      "phase": "perception",
+      "status": "complete",
+      "ms": {
+        "stt": 894,
+        "voice_to_voice": 5932
+      },
+      "caller": {
+        "at_ms": 77400,
+        "text": "le trajet est alis facile, mais le prix est trop élevé pour moi."
+      },
+      "speech_end_ms": 76506,
+      "route": "model",
+      "interim_matched": true,
+      "llm_request_ms": 77388,
+      "llm_model": "gemini-3.5-flash-lite",
+      "fallback": true,
+      "model_topic": null,
+      "topic": "other",
+      "agent": {
+        "planned_text": "Okoki koyebisa ngai makambo mosusu na ntina na yango?",
+        "at_ms": 82438
+      },
+      "tts_cached": true
+    }
+  },
+  {
+    "block": 2,
+    "position": 3,
+    "slot": 1,
+    "model": "gemini-4-live",
+    "audio_sha256": "7d6668c5d03faaef4e4331066d9b7c4b6d5dd6aacf7ab339c7095e002f84533b",
+    "expected": "cost",
+    "turn": {
+      "id": 9,
+      "phase": "perception",
+      "status": "complete",
+      "ms": {
+        "stt": 1811,
+        "llm": 721,
+        "voice_to_voice": 2582
+      },
+      "caller": {
+        "at_ms": 92837,
+        "text": "Le trajet et alis facile, mais le prix est trop élevé pour moi."
+      },
+      "speech_end_ms": 91026,
+      "route": "model",
+      "llm_request_ms": 92837,
+      "llm_model": "gemini-4-live",
+      "live_connection": 1,
+      "live_early_label": true,
+      "model_topic": "cost",
+      "topic": "cost",
+      "agent": {
+        "planned_text": "Okoki koyebisa ngai makambo mosusu mpo na mbongo yango?",
+        "at_ms": 93608
+      },
+      "tts_cached": true
+    }
+  }
+]

@@ -1,0 +1,119 @@
+{
+  "endpoint_ms": 200,
+  "clips": [
+    {
+      "name": "travel",
+      "start": 0,
+      "end": 3280
+    },
+    {
+      "name": "cost",
+      "start": 5480,
+      "end": 9560
+    },
+    {
+      "name": "trust",
+      "start": 11760,
+      "end": 15360
+    },
+    {
+      "name": "family",
+      "start": 17560,
+      "end": 21480
+    },
+    {
+      "name": "travel-450",
+      "start": 23680,
+      "end": 27210
+    },
+    {
+      "name": "cost-650",
+      "start": 29410,
+      "end": 34030
+    },
+    {
+      "name": "correction-550",
+      "start": 36230,
+      "end": 43820
+    },
+    {
+      "name": "correction-850",
+      "start": 46020,
+      "end": 53910
+    }
+  ],
+  "finals": [
+    {
+      "start": 0,
+      "end": 3296,
+      "received": 15855,
+      "text": "Ce n'est pas le prix, c'est le trajet qui est difficile. Mponangai."
+    },
+    {
+      "start": 5204,
+      "end": 9408,
+      "received": 18924,
+      "text": "Le trajet et alis facile, mais le prix est trop élevé pour moi."
+    },
+    {
+      "start": 11508,
+      "end": 15296,
+      "received": 19748,
+      "text": "Naïebite. Si je peux faire confiance aux informations sur les vaccins."
+    },
+    {
+      "start": 17300,
+      "end": 21248,
+      "received": 22491,
+      "text": "Ce ne sont pas les voisins, c'est surtout ma famille qui influencent Ngaï."
+    },
+    {
+      "start": 23444,
+      "end": 24640,
+      "received": 25366,
+      "text": "Ce n'est pas le prix."
+    },
+    {
+      "start": 24960,
+      "end": 27232,
+      "received": 28246,
+      "text": "C'est le trajet qui est difficile. Mponganga."
+    },
+    {
+      "start": 29140,
+      "end": 31296,
+      "received": 32087,
+      "text": "Le trajet est ali facile."
+    },
+    {
+      "start": 31680,
+      "end": 33888,
+      "received": 34976,
+      "text": "Mais le prix est trop élevé pour moi."
+    },
+    {
+      "start": 35988,
+      "end": 39040,
+      "received": 39782,
+      "text": "Nazali na mitungisi mpona mangwele."
+    },
+    {
+      "start": 39360,
+      "end": 43712,
+      "received": 44579,
+      "text": "Non, je voulais dire le trajet. Centre ya santé Ezali Mosika."
+    },
+    {
+      "start": 45780,
+      "end": 48832,
+      "received": 50329,
+      "text": "Nazali na mitungisi mpo na mangwele."
+    },
+    {
+      "start": 49396,
+      "end": 53792,
+      "received": 55141,
+      "text": "Non, je voulais dire le trajet. Centre ya santé Ezali Mosika."
+    }
+  ]
+}

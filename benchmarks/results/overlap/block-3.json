@@ -1,0 +1,165 @@
+[
+  {
+    "queued_ms": 8248,
+    "clip_ms": 3920,
+    "block": 3,
+    "position": 0,
+    "slot": 0,
+    "model": "gemini-4-live",
+    "audio_sha256": "59323f67c964237aac43758cb62f7451a1fbc931a5598472133102254f36b3e1",
+    "expected": "family",
+    "turn": {
+      "id": 2,
+      "phase": "perception",
+      "status": "complete",
+      "ms": {
+        "stt": 782,
+        "llm": 681,
+        "voice_to_voice": 846
+      },
+      "caller": {
+        "at_ms": 12834,
+        "text": "Ce ne sont pas les voisins. C'est surtout ma famille qui influence ngai."
+      },
+      "speech_end_ms": 12030,
+      "stt_segments": 2,
+      "stt_final_ms": 12812,
+      "route": "model",
+      "interim_matched": false,
+      "anticipated": true,
+      "llm_request_ms": 12134,
+      "llm_model": "gemini-4-live",
+      "live_connection": 1,
+      "live_early_label": true,
+      "model_topic": "family",
+      "topic": "family",
+      "agent": {
+        "planned_text": "Libota na yo elobaka nini mpo na mangwele?",
+        "at_ms": 12876
+      },
+      "tts_cached": true
+    }
+  },
+  {
+    "queued_ms": 16697,
+    "clip_ms": 3280,
+    "block": 3,
+    "position": 1,
+    "slot": 0,
+    "model": "gemini-4-live",
+    "audio_sha256": "899a634ee9858a0a368e041fdc8c8a87e333de28fb48d53a2115b6a64cced375",
+    "expected": "travel",
+    "turn": {
+      "id": 3,
+      "phase": "perception",
+      "status": "complete",
+      "ms": {
+        "stt": 739,
+        "llm": 642,
+        "voice_to_voice": 846
+      },
+      "caller": {
+        "at_ms": 20891,
+        "text": "Ce n'est pas le prix, c'est le trajet qui est difficile. Mpongangaï"
+      },
+      "speech_end_ms": 20091,
+      "stt_segments": 1,
+      "stt_final_ms": 20830,
+      "route": "model",
+      "interim_matched": false,
+      "anticipated": true,
+      "llm_request_ms": 19824,
+      "llm_model": "gemini-4-live",
+      "live_connection": 1,
+      "live_early_label": true,
+      "model_topic": "travel",
+      "topic": "travel",
+      "agent": {
+        "planned_text": "Nzela ya kokende na centre ya santé ezali ndenge nini mpo na yo?",
+        "at_ms": 20937
+      },
+      "tts_cached": true
+    }
+  },
+  {
+    "queued_ms": 27230,
+    "clip_ms": 4080,
+    "block": 3,
+    "position": 2,
+    "slot": 0,
+    "model": "gemini-4-live",
+    "audio_sha256": "7d6668c5d03faaef4e4331066d9b7c4b6d5dd6aacf7ab339c7095e002f84533b",
+    "expected": "cost",
+    "turn": {
+      "id": 4,
+      "phase": "perception",
+      "status": "complete",
+      "ms": {
+        "stt": 927,
+        "llm": 664,
+        "voice_to_voice": 2525
+      },
+      "caller": {
+        "at_ms": 32160,
+        "text": "le trajet est alis facile, mais le prix est trop élevé pour moi."
+      },
+      "speech_end_ms": 31232,
+      "stt_segments": 1,
+      "stt_final_ms": 32159,
+      "interim_changed": true,
+      "route": "model",
+      "llm_request_ms": 33041,
+      "llm_model": "gemini-4-live",
+      "live_connection": 1,
+      "live_early_label": true,
+      "model_topic": "cost",
+      "topic": "cost",
+      "agent": {
+        "planned_text": "Okoki koyebisa ngai makambo mosusu mpo na mbongo yango?",
+        "at_ms": 33757
+      },
+      "tts_cached": true
+    }
+  },
+  {
+    "queued_ms": 38770,
+    "clip_ms": 3600,
+    "block": 3,
+    "position": 3,
+    "slot": 0,
+    "model": "gemini-4-live",
+    "audio_sha256": "e02d36bcefca45a222f561e233813a10e5d5623641d48aad0d187402a1cc86d5",
+    "expected": "trust",
+    "turn": {
+      "id": 5,
+      "phase": "perception",
+      "status": "complete",
+      "ms": {
+        "stt": 746,
+        "llm": 738,
+        "voice_to_voice": 846
+      },
+      "caller": {
+        "at_ms": 43152,
+        "text": "Naïebite. Si je peux faire confiance aux informations sur les vaccins,"
+      },
+      "speech_end_ms": 42351,
+      "stt_segments": 1,
+      "stt_final_ms": 43097,
+      "route": "model",
+      "interim_matched": false,
+      "anticipated": true,
+      "llm_request_ms": 41897,
+      "llm_model": "gemini-4-live",
+      "live_connection": 1,
+      "live_early_label": true,
+      "model_topic": "trust",
+      "topic": "trust",
+      "agent": {
+        "planned_text": "Nini esalaka ete otya motema na nsango ya mangwele?",
+        "at_ms": 43197
+      },
+      "tts_cached": true
+    }
+  }
+]

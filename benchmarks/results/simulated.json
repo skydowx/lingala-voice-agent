@@ -1,0 +1,198 @@
+{
+  "source": "simulated: scripted text, mock providers, silent PCM, local sink",
+  "outcome": "completed",
+  "consent": true,
+  "adult": true,
+  "transcript": [
+    {
+      "id": 1,
+      "phase": "consent",
+      "status": "complete",
+      "ms": {
+        "tts": 20
+      },
+      "agent": {
+        "planned_text": "Mbote! Nazali mosungi ya ordinatɛrɛ. Tolingi koyeba makanisi na yo na ntina ya mangwele. Tokokoma mpe kobomba biyano na yo. Okoki kotika na ntango nyonso. Ondimi kosolola na ngai?",
+        "at_ms": 54
+      }
+    },
+    {
+      "id": 2,
+      "phase": "consent",
+      "status": "complete",
+      "ms": {
+        "stt": 51,
+        "tts": 21,
+        "voice_to_voice": 94
+      },
+      "caller": {
+        "at_ms": 224,
+        "text": "Nandimi."
+      },
+      "speech_end_ms": 173,
+      "agent": {
+        "planned_text": "Ozali na mbula zomi na mwambe to koleka?",
+        "at_ms": 267
+      }
+    },
+    {
+      "id": 3,
+      "phase": "age",
+      "status": "complete",
+      "ms": {
+        "stt": 51,
+        "tts": 21,
+        "voice_to_voice": 94
+      },
+      "caller": {
+        "at_ms": 438,
+        "text": "J’ai 24 ans."
+      },
+      "speech_end_ms": 387,
+      "agent": {
+        "planned_text": "Ntango oyoki liloba mangwele, nini eyaka na makanisi na yo?",
+        "at_ms": 481
+      }
+    },
+    {
+      "id": 4,
+      "phase": "perception",
+      "status": "interrupted",
+      "ms": {
+        "stt": 51,
+        "llm": 31,
+        "tts": 21,
+        "voice_to_voice": 125
+      },
+      "caller": {
+        "at_ms": 647,
+        "text": "Nazali na mitungisi."
+      },
+      "speech_end_ms": 596,
+      "agent": {
+        "planned_text": "Nini ezali kopesa yo mitungisi?",
+        "at_ms": 721
+      }
+    },
+    {
+      "id": 5,
+      "phase": "probe",
+      "status": "complete",
+      "ms": {
+        "stt": 50,
+        "llm": 31,
+        "tts": 21,
+        "voice_to_voice": 124
+      },
+      "caller": {
+        "at_ms": 807,
+        "text": "Non, je voulais dire le trajet. Ezali mosika."
+      },
+      "speech_end_ms": 757,
+      "corrects": 4,
+      "agent": {
+        "planned_text": "Mobembo wana ezali na bopusi nini likoló ya ekateli na yo?",
+        "at_ms": 881
+      }
+    },
+    {
+      "id": 6,
+      "phase": "probe",
+      "status": "complete",
+      "ms": {
+        "stt": 50,
+        "llm": 31,
+        "tts": 20,
+        "voice_to_voice": 124
+      },
+      "caller": {
+        "at_ms": 1051,
+        "text": "Nasengeli kozwa bisi mibale."
+      },
+      "speech_end_ms": 1001,
+      "agent": {
+        "planned_text": "Nini esali ete ozala na makanisi wana mpo na mangwele?",
+        "at_ms": 1125
+      }
+    },
+    {
+      "id": 7,
+      "phase": "influences",
+      "status": "complete",
+      "ms": {
+        "stt": 51,
+        "llm": 32,
+        "tts": 21,
+        "voice_to_voice": 125
+      },
+      "caller": {
+        "at_ms": 1292,
+        "text": "Makanisi ya libota na ngai."
+      },
+      "speech_end_ms": 1241,
+      "agent": {
+        "planned_text": "Libota na yo elobaka nini mpo na mangwele?",
+        "at_ms": 1366
+      }
+    },
+    {
+      "id": 8,
+      "phase": "detail",
+      "status": "complete",
+      "ms": {
+        "stt": 50,
+        "tts": 21,
+        "voice_to_voice": 92
+      },
+      "caller": {
+        "at_ms": 1533,
+        "text": "Balobi natuna monganga."
+      },
+      "speech_end_ms": 1483,
+      "agent": {
+        "planned_text": "Matɔndi mingi mpo na ntango na yo. Lekisá mokolo malamu!",
+        "at_ms": 1575
+      }
+    }
+  ],
+  "answers": {
+    "perception": {
+      "turn_id": 5,
+      "text": "Non, je voulais dire le trajet. Ezali mosika."
+    },
+    "probe": {
+      "turn_id": 6,
+      "text": "Nasengeli kozwa bisi mibale."
+    },
+    "influences": {
+      "turn_id": 7,
+      "text": "Makanisi ya libota na ngai."
+    },
+    "detail": {
+      "turn_id": 8,
+      "text": "Balobi natuna monganga."
+    }
+  },
+  "latency_ms": {
+    "stt": {
+      "n": 6,
+      "p50": 50,
+      "p95": 51
+    },
+    "llm": {
+      "n": 3,
+      "p50": 31,
+      "p95": 32
+    },
+    "tts": {
+      "n": 7,
+      "p50": 21,
+      "p95": 21
+    },
+    "voice_to_voice": {
+      "n": 6,
+      "p50": 94,
+      "p95": 125
+    }
+  }
+}

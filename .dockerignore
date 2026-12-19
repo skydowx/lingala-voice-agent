@@ -1,0 +1,7 @@
+*
+!requirements.txt
+!bot.py
+!agent/
+!benchmarks/
+!tests/
+**/__pycache__/

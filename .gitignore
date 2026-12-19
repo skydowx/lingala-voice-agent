@@ -1,0 +1,12 @@
+.env*
+!.env.example
+.venv/
+__pycache__/
+calls/
+*.mp4
+.pytest_cache/
+*.wav
+*.pcm
+*.mp3
+*.webm
+*.mov

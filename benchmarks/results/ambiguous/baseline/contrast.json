@@ -1,0 +1,200 @@
+{
+  "source": "live WebRTC, synthetic caller, gladia STT",
+  "outcome": "completed",
+  "consent": true,
+  "adult": true,
+  "transcript": [
+    {
+      "id": 1,
+      "phase": "consent",
+      "status": "complete",
+      "ms": {
+        "tts": 1192
+      },
+      "agent": {
+        "planned_text": "Mbote! Nazali mosungi ya ordinatɛrɛ. Tolingi koyeba makanisi na yo na ntina ya mangwele. Tokokoma mpe kobomba biyano na yo. Okoki kotika na ntango nyonso. Ondimi kosolola na ngai?",
+        "at_ms": 3057
+      },
+      "tts_request_ms": 1826
+    },
+    {
+      "id": 2,
+      "phase": "consent",
+      "status": "complete",
+      "ms": {
+        "stt": 1176,
+        "tts": 1076,
+        "voice_to_voice": 1230
+      },
+      "caller": {
+        "at_ms": 22713,
+        "text": "Oui, je consens."
+      },
+      "speech_end_ms": 21537,
+      "agent": {
+        "planned_text": "Ozali na mbula zomi na mwambe to koleka?",
+        "at_ms": 22767
+      },
+      "tts_prepared": true,
+      "tts_request_ms": 3019
+    },
+    {
+      "id": 3,
+      "phase": "age",
+      "status": "complete",
+      "ms": {
+        "stt": 1328,
+        "tts": 601,
+        "voice_to_voice": 1382
+      },
+      "caller": {
+        "at_ms": 28484,
+        "text": "J'ai 24 ans."
+      },
+      "speech_end_ms": 27156,
+      "agent": {
+        "planned_text": "Ntango oyoki liloba mangwele, nini eyaka na makanisi na yo?",
+        "at_ms": 28538
+      },
+      "tts_prepared": true,
+      "tts_request_ms": 22719
+    },
+    {
+      "id": 4,
+      "phase": "perception",
+      "status": "complete",
+      "ms": {
+        "stt": 1522,
+        "llm": 4702,
+        "voice_to_voice": 5201
+      },
+      "caller": {
+        "at_ms": 39338,
+        "text": "Ce n'est pas le prix, c'est le trajet qui est difficile. Mponganga."
+      },
+      "speech_end_ms": 37816,
+      "route": "model",
+      "interim_matched": true,
+      "llm_request_ms": 38266,
+      "model_topic": "travel",
+      "topic": "travel",
+      "agent": {
+        "planned_text": "Nzela ya kokende na centre ya santé ezali ndenge nini mpo na yo?",
+        "at_ms": 43017
+      },
+      "tts_cached": true
+    },
+    {
+      "id": 5,
+      "phase": "probe",
+      "status": "complete",
+      "ms": {
+        "stt": 1648,
+        "tts": 654,
+        "voice_to_voice": 1701,
+        "llm": 5089
+      },
+      "caller": {
+        "at_ms": 53444,
+        "text": "Nasengeli Kozwa bisi mibale."
+      },
+      "speech_end_ms": 51796,
+      "route": "fixed",
+      "agent": {
+        "planned_text": "Nini esali ete ozala na makanisi wana mpo na mangwele?",
+        "at_ms": 53497
+      },
+      "tts_prepared": true,
+      "tts_request_ms": 42980,
+      "llm_request_ms": 53455,
+      "answer_topic": "travel",
+      "topic": "travel"
+    },
+    {
+      "id": 6,
+      "phase": "influences",
+      "status": "complete",
+      "ms": {
+        "stt": 1268,
+        "voice_to_voice": 1340
+      },
+      "caller": {
+        "at_ms": 64006,
+        "text": "Le trajet et alis facile, mais le prix est trop élevé pour moi."
+      },
+      "speech_end_ms": 62738,
+      "route": "model",
+      "interim_matched": true,
+      "llm_request_ms": 63188,
+      "fallback": true,
+      "model_topic": null,
+      "topic": "other",
+      "agent": {
+        "planned_text": "Okoki koyebisa ngai makambo mosusu na ntina na yango?",
+        "at_ms": 64078
+      },
+      "tts_cached": true
+    },
+    {
+      "id": 7,
+      "phase": "detail",
+      "status": "complete",
+      "ms": {
+        "stt": 1265,
+        "tts": 866,
+        "voice_to_voice": 1322
+      },
+      "caller": {
+        "at_ms": 71680,
+        "text": "Balobi natunamonganga."
+      },
+      "speech_end_ms": 70415,
+      "agent": {
+        "planned_text": "Matɔndi mingi mpo na ntango na yo. Lekisá mokolo malamu!",
+        "at_ms": 71737
+      },
+      "tts_prepared": true,
+      "tts_request_ms": 53451
+    }
+  ],
+  "answers": {
+    "perception": {
+      "turn_id": 4,
+      "text": "Ce n'est pas le prix, c'est le trajet qui est difficile. Mponganga."
+    },
+    "probe": {
+      "turn_id": 5,
+      "text": "Nasengeli Kozwa bisi mibale."
+    },
+    "influences": {
+      "turn_id": 6,
+      "text": "Le trajet et alis facile, mais le prix est trop élevé pour moi."
+    },
+    "detail": {
+      "turn_id": 7,
+      "text": "Balobi natunamonganga."
+    }
+  },
+  "latency_ms": {
+    "stt": {
+      "n": 6,
+      "p50": 1268,
+      "p95": 1648
+    },
+    "llm": {
+      "n": 2,
+      "p50": 4702,
+      "p95": 5089
+    },
+    "tts": {
+      "n": 5,
+      "p50": 866,
+      "p95": 1192
+    },
+    "voice_to_voice": {
+      "n": 6,
+      "p50": 1340,
+      "p95": 5201
+    }
+  }
+}

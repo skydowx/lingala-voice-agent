@@ -1,0 +1,154 @@
+[
+  {
+    "queued_ms": 7459,
+    "clip_ms": 4080,
+    "block": 1,
+    "position": 0,
+    "slot": 0,
+    "model": "gemini-4-live",
+    "audio_sha256": "7d6668c5d03faaef4e4331066d9b7c4b6d5dd6aacf7ab339c7095e002f84533b",
+    "expected": "cost",
+    "turn": {
+      "id": 2,
+      "phase": "perception",
+      "status": "complete",
+      "ms": {
+        "stt": 946,
+        "llm": 671,
+        "voice_to_voice": 1675
+      },
+      "caller": {
+        "at_ms": 12418,
+        "text": "Le trajet est alis facile, mais le prix est trop élevé pour moi."
+      },
+      "speech_end_ms": 11458,
+      "stt_segments": 1,
+      "route": "model",
+      "llm_request_ms": 12418,
+      "llm_model": "gemini-4-live",
+      "live_connection": 1,
+      "live_early_label": true,
+      "model_topic": "cost",
+      "topic": "cost",
+      "agent": {
+        "planned_text": "Okoki koyebisa ngai makambo mosusu mpo na mbongo yango?",
+        "at_ms": 13133
+      },
+      "tts_cached": true
+    }
+  },
+  {
+    "queued_ms": 18142,
+    "clip_ms": 3600,
+    "block": 1,
+    "position": 1,
+    "slot": 0,
+    "model": "gemini-4-live",
+    "audio_sha256": "e02d36bcefca45a222f561e233813a10e5d5623641d48aad0d187402a1cc86d5",
+    "expected": "trust",
+    "turn": {
+      "id": 3,
+      "phase": "perception",
+      "status": "complete",
+      "ms": {
+        "stt": 1033,
+        "llm": 829,
+        "voice_to_voice": 1906
+      },
+      "caller": {
+        "at_ms": 22750,
+        "text": "Naïebite. Si je peux faire confiance aux informations sur les vaccins."
+      },
+      "speech_end_ms": 21717,
+      "stt_segments": 1,
+      "route": "model",
+      "llm_request_ms": 22750,
+      "llm_model": "gemini-4-live",
+      "live_connection": 1,
+      "live_early_label": true,
+      "model_topic": "trust",
+      "topic": "trust",
+      "agent": {
+        "planned_text": "Nini esalaka ete otya motema na nsango ya mangwele?",
+        "at_ms": 23623
+      },
+      "tts_cached": true
+    }
+  },
+  {
+    "queued_ms": 28004,
+    "clip_ms": 3920,
+    "block": 1,
+    "position": 2,
+    "slot": 0,
+    "model": "gemini-4-live",
+    "audio_sha256": "59323f67c964237aac43758cb62f7451a1fbc931a5598472133102254f36b3e1",
+    "expected": "family",
+    "turn": {
+      "id": 4,
+      "phase": "perception",
+      "status": "complete",
+      "ms": {
+        "stt": 1537,
+        "llm": 650,
+        "voice_to_voice": 2237
+      },
+      "caller": {
+        "at_ms": 33314,
+        "text": "Ce ne sont pas les voisins, c'est surtout ma famille qui influencent Ngaï."
+      },
+      "speech_end_ms": 31777,
+      "stt_segments": 1,
+      "route": "model",
+      "llm_request_ms": 33314,
+      "llm_model": "gemini-4-live",
+      "live_connection": 1,
+      "live_early_label": true,
+      "model_topic": "family",
+      "topic": "family",
+      "agent": {
+        "planned_text": "Libota na yo elobaka nini mpo na mangwele?",
+        "at_ms": 34014
+      },
+      "tts_cached": true
+    }
+  },
+  {
+    "queued_ms": 37837,
+    "clip_ms": 3280,
+    "block": 1,
+    "position": 3,
+    "slot": 0,
+    "model": "gemini-4-live",
+    "audio_sha256": "899a634ee9858a0a368e041fdc8c8a87e333de28fb48d53a2115b6a64cced375",
+    "expected": "travel",
+    "turn": {
+      "id": 5,
+      "phase": "perception",
+      "status": "complete",
+      "ms": {
+        "stt": 720,
+        "llm": 843,
+        "voice_to_voice": 1848
+      },
+      "caller": {
+        "at_ms": 42196,
+        "text": "Ce n'est pas le prix, c'est le trajet qui est difficile. Mponangai."
+      },
+      "speech_end_ms": 41236,
+      "stt_segments": 1,
+      "route": "model",
+      "llm_request_ms": 42197,
+      "llm_model": "gemini-4-live",
+      "live_connection": 1,
+      "live_early_label": true,
+      "model_topic": "travel",
+      "topic": "travel",
+      "agent": {
+        "planned_text": "Nzela ya kokende na centre ya santé ezali ndenge nini mpo na yo?",
+        "at_ms": 43084
+      },
+      "tts_cached": true
+    }
+  }
+]

@@ -1,0 +1,18 @@
+services:
+  interview:
+    build: .
+    network_mode: host
+    environment:
+      STT_PROVIDER: ${STT_PROVIDER:-gladia}
+      TTS_PROVIDER: ${TTS_PROVIDER:-gemini}
+      GLADIA_REGION: ${GLADIA_REGION:-us}
+      GLADIA_ENDPOINT_MS: ${GLADIA_ENDPOINT_MS:-200}
+      GLADIA_API_KEY: ${GLADIA_API_KEY:-}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      ELEVENLABS_API_KEY: ${ELEVENLABS_API_KEY:-}
+      ELEVENLABS_VOICE_ID: ${ELEVENLABS_VOICE_ID:-JBFqnCBsd6RMkjVDRZzb}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-3.5-flash-lite}
+      GEMINI_LIVE_TOPICS: ${GEMINI_LIVE_TOPICS:-1}
+      OVERLAP_TURNS: ${OVERLAP_TURNS:-1}
+    volumes:
+      - ./calls:/app/calls

@@ -1,0 +1,240 @@
+{
+  "source": "live WebRTC, synthetic caller, gladia STT",
+  "outcome": "completed",
+  "consent": true,
+  "adult": true,
+  "transcript": [
+    {
+      "id": 1,
+      "phase": "consent",
+      "status": "complete",
+      "ms": {},
+      "agent": {
+        "planned_text": "Mbote! Nazali mosungi ya ordinatɛrɛ. Tolingi koyeba makanisi na yo na ntina ya mangwele. Tokokoma mpe kobomba biyano na yo. Okoki kotika na ntango nyonso. Ondimi kosolola na ngai?",
+        "at_ms": 3805
+      },
+      "tts_cached": true
+    },
+    {
+      "id": 2,
+      "phase": "consent",
+      "status": "complete",
+      "ms": {
+        "stt": 738,
+        "voice_to_voice": 1225
+      },
+      "caller": {
+        "at_ms": 23406,
+        "text": "Oui, je consens."
+      },
+      "speech_end_ms": 22225,
+      "stt_segments": 1,
+      "stt_final_ms": 22963,
+      "agent": {
+        "planned_text": "Ozali na mbula zomi na mwambe to koleka?",
+        "at_ms": 23450
+      },
+      "tts_cached": true
+    },
+    {
+      "id": 3,
+      "phase": "age",
+      "status": "complete",
+      "ms": {
+        "stt": 753,
+        "voice_to_voice": 1232
+      },
+      "caller": {
+        "at_ms": 29319,
+        "text": "J'ai 24 ans."
+      },
+      "speech_end_ms": 28138,
+      "stt_segments": 1,
+      "stt_final_ms": 28891,
+      "agent": {
+        "planned_text": "Ntango oyoki liloba mangwele, nini eyaka na makanisi na yo?",
+        "at_ms": 29370
+      },
+      "tts_cached": true
+    },
+    {
+      "id": 4,
+      "phase": "perception",
+      "status": "interrupted",
+      "ms": {
+        "stt": 789,
+        "voice_to_voice": 1232,
+        "llm": 688
+      },
+      "caller": {
+        "at_ms": 40018,
+        "text": "Nazali na mitungisi mpona mangwele"
+      },
+      "speech_end_ms": 38838,
+      "stt_segments": 1,
+      "stt_final_ms": 39627,
+      "topic": "concern",
+      "route": "explicit_cue",
+      "agent": {
+        "planned_text": "Okoki koyebisa ngai makambo mosusu mpo na mitungisi yango?",
+        "at_ms": 40070
+      },
+      "tts_cached": true,
+      "llm_request_ms": 40029,
+      "llm_model": "gemini-4-live",
+      "live_connection": 1,
+      "live_early_label": true,
+      "answer_topic": "concern",
+      "interrupt_to_quiet_ms": 529
+    },
+    {
+      "id": 5,
+      "phase": "probe",
+      "status": "complete",
+      "ms": {
+        "stt": 772,
+        "voice_to_voice": 852,
+        "llm": 905
+      },
+      "caller": {
+        "at_ms": 45679,
+        "text": "non, je voulais dire le trajet. Centre ya santé Ezali Mosika"
+      },
+      "speech_end_ms": 44879,
+      "stt_segments": 1,
+      "stt_final_ms": 45651,
+      "corrects": 4,
+      "topic": "travel",
+      "route": "explicit_cue",
+      "agent": {
+        "planned_text": "Nzela ya kokende na centre ya santé ezali ndenge nini mpo na yo?",
+        "at_ms": 45731
+      },
+      "tts_cached": true,
+      "llm_request_ms": 45693,
+      "llm_model": "gemini-4-live",
+      "live_connection": 1,
+      "live_early_label": true,
+      "answer_topic": "travel"
+    },
+    {
+      "id": 6,
+      "phase": "probe",
+      "status": "complete",
+      "ms": {
+        "stt": 805,
+        "voice_to_voice": 861,
+        "llm": 691
+      },
+      "caller": {
+        "at_ms": 55323,
+        "text": "Nasengeli Kozwa bisi mibale."
+      },
+      "speech_end_ms": 54518,
+      "stt_segments": 1,
+      "stt_final_ms": 55323,
+      "route": "fixed",
+      "agent": {
+        "planned_text": "Nini esali ete ozala na makanisi wana mpo na mangwele?",
+        "at_ms": 55379
+      },
+      "tts_cached": true,
+      "llm_request_ms": 55336,
+      "llm_model": "gemini-4-live",
+      "live_connection": 1,
+      "live_early_label": true,
+      "answer_topic": "travel",
+      "topic": "travel"
+    },
+    {
+      "id": 7,
+      "phase": "influences",
+      "status": "complete",
+      "ms": {
+        "stt": 759,
+        "voice_to_voice": 841,
+        "llm": 691
+      },
+      "caller": {
+        "at_ms": 63979,
+        "text": "Makanisi ya Libota ngay"
+      },
+      "speech_end_ms": 63179,
+      "stt_segments": 1,
+      "stt_final_ms": 63938,
+      "topic": "family",
+      "route": "explicit_cue",
+      "agent": {
+        "planned_text": "Libota na yo elobaka nini mpo na mangwele?",
+        "at_ms": 64020
+      },
+      "tts_cached": true,
+      "llm_request_ms": 63987,
+      "llm_model": "gemini-4-live",
+      "live_connection": 1,
+      "live_early_label": true,
+      "answer_topic": "family"
+    },
+    {
+      "id": 8,
+      "phase": "detail",
+      "status": "complete",
+      "ms": {
+        "stt": 784,
+        "voice_to_voice": 1232
+      },
+      "caller": {
+        "at_ms": 70760,
+        "text": "bilobi natunamonganga"
+      },
+      "speech_end_ms": 69579,
+      "stt_segments": 1,
+      "stt_final_ms": 70363,
+      "agent": {
+        "planned_text": "Matɔndi mingi mpo na ntango na yo. Lekisá mokolo malamu!",
+        "at_ms": 70811
+      },
+      "tts_cached": true
+    }
+  ],
+  "answers": {
+    "perception": {
+      "turn_id": 5,
+      "text": "non, je voulais dire le trajet. Centre ya santé Ezali Mosika"
+    },
+    "probe": {
+      "turn_id": 6,
+      "text": "Nasengeli Kozwa bisi mibale."
+    },
+    "influences": {
+      "turn_id": 7,
+      "text": "Makanisi ya Libota ngay"
+    },
+    "detail": {
+      "turn_id": 8,
+      "text": "bilobi natunamonganga"
+    }
+  },
+  "latency_ms": {
+    "stt": {
+      "n": 6,
+      "p50": 759,
+      "p95": 805
+    },
+    "llm": {
+      "n": 3,
+      "p50": 691,
+      "p95": 905
+    },
+    "tts": {
+      "n": 0,
+      "p50": null,
+      "p95": null
+    },
+    "voice_to_voice": {
+      "n": 6,
+      "p50": 861,
+      "p95": 1232
+    }
+  }
+}

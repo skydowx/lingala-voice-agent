@@ -1,0 +1,203 @@
+{
+  "source": "live WebRTC, synthetic caller, gladia STT",
+  "outcome": "completed",
+  "consent": true,
+  "adult": true,
+  "transcript": [
+    {
+      "id": 1,
+      "phase": "consent",
+      "status": "complete",
+      "ms": {
+        "tts": 1152
+      },
+      "agent": {
+        "planned_text": "Mbote! Nazali mosungi ya ordinatɛrɛ. Tolingi koyeba makanisi na yo na ntina ya mangwele. Tokokoma mpe kobomba biyano na yo. Okoki kotika na ntango nyonso. Ondimi kosolola na ngai?",
+        "at_ms": 3222
+      },
+      "tts_request_ms": 2031
+    },
+    {
+      "id": 2,
+      "phase": "consent",
+      "status": "complete",
+      "ms": {
+        "stt": 1078,
+        "tts": 1220,
+        "voice_to_voice": 1120
+      },
+      "caller": {
+        "at_ms": 22759,
+        "text": "Oui, je consens."
+      },
+      "speech_end_ms": 21681,
+      "agent": {
+        "planned_text": "Ozali na mbula zomi na mwambe to koleka?",
+        "at_ms": 22801
+      },
+      "tts_prepared": true,
+      "tts_request_ms": 3184
+    },
+    {
+      "id": 3,
+      "phase": "age",
+      "status": "complete",
+      "ms": {
+        "stt": 1247,
+        "tts": 866,
+        "voice_to_voice": 1301
+      },
+      "caller": {
+        "at_ms": 28487,
+        "text": "J'ai 24 ans."
+      },
+      "speech_end_ms": 27240,
+      "agent": {
+        "planned_text": "Ntango oyoki liloba mangwele, nini eyaka na makanisi na yo?",
+        "at_ms": 28541
+      },
+      "tts_prepared": true,
+      "tts_request_ms": 22763
+    },
+    {
+      "id": 4,
+      "phase": "perception",
+      "status": "complete",
+      "ms": {
+        "stt": 936,
+        "llm": 964,
+        "voice_to_voice": 1951
+      },
+      "caller": {
+        "at_ms": 39137,
+        "text": "Naïebite. Si je peux faire confiance aux informations sur les vaccins."
+      },
+      "speech_end_ms": 38201,
+      "interim_changed": true,
+      "route": "model",
+      "llm_request_ms": 39138,
+      "llm_model": "gemini-3.5-flash-lite",
+      "model_topic": "trust",
+      "topic": "trust",
+      "agent": {
+        "planned_text": "Nini esalaka ete otya motema na nsango ya mangwele?",
+        "at_ms": 40152
+      },
+      "tts_cached": true
+    },
+    {
+      "id": 5,
+      "phase": "probe",
+      "status": "complete",
+      "ms": {
+        "stt": 1634,
+        "tts": 752,
+        "voice_to_voice": 1682,
+        "llm": 2667
+      },
+      "caller": {
+        "at_ms": 48655,
+        "text": "Nasengeli Kozwa bisi mibale."
+      },
+      "speech_end_ms": 47021,
+      "route": "fixed",
+      "agent": {
+        "planned_text": "Nini esali ete ozala na makanisi wana mpo na mangwele?",
+        "at_ms": 48703
+      },
+      "tts_prepared": true,
+      "tts_request_ms": 40110,
+      "llm_request_ms": 48666,
+      "llm_model": "gemini-3.5-flash-lite",
+      "answer_topic": "travel",
+      "topic": "travel"
+    },
+    {
+      "id": 6,
+      "phase": "influences",
+      "status": "complete",
+      "ms": {
+        "stt": 1742,
+        "llm": 3755,
+        "voice_to_voice": 5550
+      },
+      "caller": {
+        "at_ms": 59224,
+        "text": "Ce ne sont pas les voisins. C'est surtout ma famille qui influence Ngaï."
+      },
+      "speech_end_ms": 57482,
+      "interim_changed": true,
+      "route": "model",
+      "llm_request_ms": 59224,
+      "llm_model": "gemini-3.5-flash-lite",
+      "model_topic": "family",
+      "topic": "family",
+      "agent": {
+        "planned_text": "Libota na yo elobaka nini mpo na mangwele?",
+        "at_ms": 63032
+      },
+      "tts_cached": true
+    },
+    {
+      "id": 7,
+      "phase": "detail",
+      "status": "complete",
+      "ms": {
+        "stt": 1151,
+        "tts": 784,
+        "voice_to_voice": 1191
+      },
+      "caller": {
+        "at_ms": 69771,
+        "text": "Bilobi natunamonganga."
+      },
+      "speech_end_ms": 68620,
+      "agent": {
+        "planned_text": "Matɔndi mingi mpo na ntango na yo. Lekisá mokolo malamu!",
+        "at_ms": 69811
+      },
+      "tts_prepared": true,
+      "tts_request_ms": 48663
+    }
+  ],
+  "answers": {
+    "perception": {
+      "turn_id": 4,
+      "text": "Naïebite. Si je peux faire confiance aux informations sur les vaccins."
+    },
+    "probe": {
+      "turn_id": 5,
+      "text": "Nasengeli Kozwa bisi mibale."
+    },
+    "influences": {
+      "turn_id": 6,
+      "text": "Ce ne sont pas les voisins. C'est surtout ma famille qui influence Ngaï."
+    },
+    "detail": {
+      "turn_id": 7,
+      "text": "Bilobi natunamonganga."
+    }
+  },
+  "latency_ms": {
+    "stt": {
+      "n": 6,
+      "p50": 1151,
+      "p95": 1742
+    },
+    "llm": {
+      "n": 3,
+      "p50": 2667,
+      "p95": 3755
+    },
+    "tts": {
+      "n": 5,
+      "p50": 866,
+      "p95": 1220
+    },
+    "voice_to_voice": {
+      "n": 6,
+      "p50": 1301,
+      "p95": 5550
+    }
+  }
+}
