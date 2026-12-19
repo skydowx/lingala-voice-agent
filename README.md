@@ -2,6 +2,10 @@
 
 A short, voluntary interview about vaccines. The agent asks for consent, checks that the caller is at least 18 and asks two open questions in Lingala. You can mix in French, interrupt a follow-up or say “stop” to leave.
 
+**[Download the walkthrough (MP4, 3 min 14 sec)](https://github.com/skydowx/lingala-voice-agent/releases/download/v1.0.0/Walkthrough.mp4)** · [Release notes](https://github.com/skydowx/lingala-voice-agent/releases/tag/v1.0.0)
+
+The synthetic caller interrupts at 1:08. Listen for how the agent handles the correction and changes its next question.
+
 [Read a complete call](sample/interview.json) · [See how the timing works](docs/performance.md) · [Try the demo script](docs/walkthrough.md)
 
 ## Run it locally
