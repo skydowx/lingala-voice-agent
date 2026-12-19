@@ -31,3 +31,13 @@ class Anticipation(unittest.TestCase):
         self.assertEqual(hold_ms("Expérience personnelle", "detail"), 920)
         for text in ("Oui", "Je pense", "Je veux savoir parce que", "Nalingi koyeba mpo na"):
             self.assertEqual(hold_ms(text, "detail"), 1180)
+
+    def test_pause_during_correction_or_brief_concern(self):
+        for fragment, phase, pause in [
+            ("Pardon, je voulais dire le trajet.", "probe", 713),
+            ("Nazalina mitungisi.", "influences", 960),
+            ("Nazali na mitungisi.", "influences", 960),
+        ]:
+            self.assertGreater(hold_ms(fragment, phase), pause + 120)
+        self.assertEqual(hold_ms("Pardon, je voulais dire le trajet. Le centre ya santé ezali mosika.", "probe"), 800)
+        self.assertEqual(hold_ms("Nazali na mitungisi. Ma sœur a eu de la fièvre après son vaccin.", "influences"), 800)

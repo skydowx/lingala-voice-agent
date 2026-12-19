@@ -63,6 +63,13 @@ def normalize(text):
     return " ".join(re.findall(r"\w+", text.casefold()))
 
 
+def starts_correction(text):
+    return normalize(text).startswith((
+        "non ", "te ", "pardon ", "je voulais dire ", "nalobi ",
+        "je me corrige ", "je veux dire ", "excusez moi je voulais ",
+    ))
+
+
 def topic_cues(answer):
     words = set(normalize(answer).split())
     cues = {
@@ -79,7 +86,7 @@ QUALIFIERS = {"non", "ne", "pas", "te", "mais", "kasi", "sauf", "sans", "soki", 
 
 def immediate_probe(answer, turn):
     """Only commit to narrow, affirmative cues. Leave nuance to the model."""
-    if turn["phase"] == "probe" and "corrects" not in turn:
+    if turn.get("answer_key", turn["phase"]) == "probe" and "corrects" not in turn:
         return Q2
     text = normalize(answer)
     if "corrects" in turn:
@@ -108,7 +115,7 @@ def resolve_topic(answer, prediction=None):
 def select_probe(answer, turn, prediction=None):
     prediction = resolve_topic(answer, prediction)
     turn["topic"] = prediction
-    if turn["phase"] == "probe" and "corrects" not in turn:
+    if turn.get("answer_key", turn["phase"]) == "probe" and "corrects" not in turn:
         return Q2
     return PROBES[prediction]
 
@@ -210,11 +217,19 @@ class Interview:
         if self.phase == "done":
             return CLOSE
         previous = self.turns[-2] if len(self.turns) > 1 else {}
-        correction = (previous.get("status") == "interrupted" and
-                      previous.get("phase") in self.answers and
-                      (self.phase == previous["phase"] or
-                       text.startswith(("non ", "te ", "pardon ", "je voulais dire ", "nalobi "))))
-        key = previous["phase"] if correction else self.phase
+        prior_key = previous.get("answer_key", previous.get("phase"))
+        interrupted = (previous.get("status") == "interrupted" and
+                       prior_key in self.answers and
+                       self.answers[prior_key]["turn_id"] == previous["id"])
+        correction = interrupted and starts_correction(text)
+        # Speech before the first outgoing frame cannot answer an unheard
+        # question. Keep the raw turns and join only the extracted answer.
+        continuation = interrupted and not correction and "at_ms" not in previous.get("agent", {})
+        key = prior_key if correction or continuation else self.phase
+        turn["answer_key"] = key
+        if continuation:
+            turn["continues"] = previous["id"]
+            raw = self.answers[key]["text"] + " " + raw
         self.answers[key] = {"turn_id": turn["id"], "text": raw}
         if correction:
             turn["corrects"] = previous["id"]

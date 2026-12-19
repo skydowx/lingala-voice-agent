@@ -46,4 +46,6 @@ flowchart LR
 
 Gemini also voices the questions. To use ElevenLabs, set `TTS_PROVIDER=elevenlabs` and add its key. If you hit a limit, check provider quota before retrying. A Gladia authentication error can mean a region mismatch.
 
+For a second transcript, set `REVIEW_TRANSCRIPTS=1` with Gladia. This sends eligible answer audio to Gemini in the background and may use extra quota. The record flags disagreements in `second_pass`. The live dialogue still uses Gladia. This option is off by default.
+
 The [sample](sample/interview.json) uses synthetic voices and live services. It includes an interruption, a correction and five live synthesis requests. Recognition can merge or mishear words. The raw transcript preserves those errors. This is a demo and still needs a fluent speaker's review.

@@ -21,7 +21,7 @@ async def main(root, ms, resume=False):
                  ("correction-550","travel"), ("correction-850","travel")]
         trials = [(i,0,0,target,clips[key]) for i,(key,target) in enumerate(cases)]
         settings_path = root / "settings.json"
-        timing = ({"local_silence_ms": 320, "hold_ms": [800, 1180], "anticipation": True}
+        timing = ({"local_silence_ms": 416, "hold_ms": [800, 920, 1180, 1300], "anticipation": True}
                   if os.getenv("OVERLAP_TURNS", "1") == "1" else {"local_silence_ms": 960})
         config = {"endpoint_ms": ms, **timing}
         if settings_path.exists():

@@ -9,7 +9,7 @@ from dotenv import load_dotenv
 # Pipecat's runner reloads .env with override=True on import.
 _requested = {key: os.environ[key] for key in (
     "GEMINI_MODEL", "GEMINI_LIVE_TOPICS", "OVERLAP_TURNS", "GLADIA_ENDPOINT_MS",
-    "STT_PROVIDER", "GLADIA_REGION", "TTS_PROVIDER",
+    "STT_PROVIDER", "GLADIA_REGION", "TTS_PROVIDER", "REVIEW_TRANSCRIPTS",
 ) if key in os.environ}
 load_dotenv()
 
@@ -18,7 +18,7 @@ from loguru import logger
 from pipecat.audio.vad.silero import SileroVADAnalyzer
 from pipecat.audio.vad.vad_analyzer import VADParams
 from pipecat.frames.frames import (
-    CancelFrame, EndFrame, EndTaskFrame, InterimTranscriptionFrame, TranscriptionFrame, TTSAudioRawFrame,
+    CancelFrame, EndFrame, EndTaskFrame, InputAudioRawFrame, InterimTranscriptionFrame, TranscriptionFrame, TTSAudioRawFrame,
     TTSStartedFrame, TTSStoppedFrame, VADUserStartedSpeakingFrame,
     VADUserStoppedSpeakingFrame,
 )
@@ -33,7 +33,8 @@ from pipecat.services.gladia.stt import GladiaSTTService
 from pipecat.transports.base_transport import TransportParams
 from pipecat.transports.smallwebrtc.transport import SmallWebRTCTransport
 
-from agent.speech import GeminiSTT
+from agent.speech import GeminiSTT, transcribe
+from agent.review import AudioReview
 from agent.anticipation import compatible, worth_starting, hold_ms
 from agent.live_topics import LiveTopics
 from agent.prepare_probes import cached_audio, use_gemini
@@ -54,6 +55,7 @@ class Dialogue(FrameProcessor):
         self.fragments = []
         self.fragment_timeout = None
         self.overlap = False
+        self.review = None
         self.debounce = self.hold = None
         self.labels = {}
         self.prepared = {}
@@ -259,10 +261,15 @@ class Dialogue(FrameProcessor):
         for job in jobs:
             job.cancel()
         await asyncio.gather(*jobs, return_exceptions=True)
+        if self.review:
+            await self.review.close()
 
     async def speak(self, turn):
+        audio = self.review.take() if self.review else None
         try:
             text = CLOSE if turn.get("emergency_close") else await self.call.respond(turn, self.probe)
+            if audio and turn.get("answer_key"):
+                self.review.submit(turn, audio)
             turn["agent"] = {"planned_text": text}
             context = str(turn["id"])
             await self.push_frame(TTSStartedFrame(context_id=context))
@@ -349,7 +356,11 @@ class Dialogue(FrameProcessor):
             self.cancel_fragment_timeout()
             await self.interrupt(closing=True)
         elif direction == FrameDirection.DOWNSTREAM and self.call.phase != "done":
+            if self.review and isinstance(frame, InputAudioRawFrame):
+                self.review.feed(frame.audio)
             if isinstance(frame, VADUserStartedSpeakingFrame):
+                if self.review:
+                    self.review.start()
                 self.cancel_idle()
                 self.cancel_hold()
                 self.discard_preview()
@@ -469,9 +480,13 @@ def recognition(http):
             messages_config=MessagesConfig(receive_partial_transcripts=True),
             realtime_processing=RealtimeProcessingConfig(
                 custom_vocabulary=True,
-                custom_vocabulary_config=CustomVocabularyConfig(vocabulary=[
+                custom_vocabulary_config=CustomVocabularyConfig(default_intensity=0.65, vocabulary=[
                     "mangwele", "centre ya santé", "mosika", "bisi", "libota",
                     "monganga", "mitungisi", "ezali", "nandimi", "mbula",
+                    "nazali", "na ngai", "makanisi", "balobi", "natuna", "kotuna",
+                    "biso", "mpo na", "na libota", "mibale", "nasengeli", "kozwa",
+                    "mbongo", "motema", "nalingi", "mituna", "santé", "vaccin",
+                    "vaccins", "fièvre", "nzela", "trajet", "ezali mosika",
                 ])),
             language_config=LanguageConfig(languages=["ln", "fr"], code_switching=True)))
 
@@ -487,10 +502,12 @@ async def bot(runner_args, *, interview=None):
         providers = Providers(client, http, call)
         dialogue = Dialogue(call, providers)
         stt = recognition(http)
+        if isinstance(stt, GladiaSTTService) and os.getenv("REVIEW_TRANSCRIPTS") == "1":
+            dialogue.review = AudioReview(http, call, transcribe)
         # With explicit finalization, Dialogue separately guards the end of a turn.
         silence = 0.96 if isinstance(stt, GladiaSTTService) else 0.45
         if isinstance(stt, EarlyGladia):
-            silence = 0.32
+            silence = 0.416
             dialogue.overlap = True
         vad = VADProcessor(vad_analyzer=SileroVADAnalyzer(params=VADParams(start_secs=0.12, stop_secs=silence)))
         stt_ready = asyncio.Event()

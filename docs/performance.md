@@ -13,7 +13,9 @@ The median of the middle pair was 936 ms. The JSON uses nearest rank for percent
 
 ## Why the times overlap
 
-Gladia gets streaming audio. After 320 ms of silence we ask it to finish the transcript. We usually wait at least 800 ms from the estimated end of speech, or 1,180 ms for screening and short or unfinished answers. When speech resumes we cancel the pending response.
+Gladia gets streaming audio. The sample used a 320 ms silence threshold. The current version asks for a final transcript after 416 ms to avoid splitting words. The agent waits at least 800 ms from the estimated end of speech, with longer waits for screening or fragments. A short correction or brief opening phrase can take 1,300 ms. Resuming speech cancels the pending reply.
+
+In a follow-up test, a synthetic caller paused for about 0.7 seconds during a correction and nearly a second before switching languages. The agent kept both answers intact and stopped its interrupted question in about 510 ms. Median server latency was 980.5 ms across six completed turns with cached speech. The median gap between voices on the recorded audio tracks was about 1.21 seconds, including transport and playback. One background topic request timed out after playback had started. The agent used the explicit topic cue.
 
 STT ends when the final text arrives. LLM time runs from the request to the first output token. Simple cues can trigger a reply while the label runs in the background. TTS ends at the first audio bytes. Gemini returns a complete clip. The agent can prepare the next fixed question while speaking.
 

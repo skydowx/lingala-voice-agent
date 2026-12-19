@@ -1,5 +1,5 @@
 """Conservative reuse rules for provisional topic selection on eligible speech."""
-from agent.interview import normalize, QUALIFIERS, topic_cues
+from agent.interview import normalize, QUALIFIERS, topic_cues, starts_correction
 
 # Only use these as evidence that a provisional request is worth starting.
 # The model still selects the label, and the interview acts on finals only.
@@ -54,6 +54,12 @@ def hold_ms(text, phase):
     words = normalize(text).split()
     if phase in ("consent", "age") or not words or words[-1] in GUARDS | OPEN_ENDINGS:
         return 1180
+    # The revised subject often precedes an explanation in another language.
+    # Allow for speech onset detection as well as the actual pause.
+    if len(words) <= 8 and starts_correction(text):
+        return 1300
+    if phase in ("perception", "influences") and len(words) <= 3:
+        return 1300
     # A brief answer to the final probe needs no topic decision. Allow
     # more time than a long answer, retaining the full guard for fragments.
     if phase == "detail" and len(words) == 2 and sum(map(len, words)) >= 12:

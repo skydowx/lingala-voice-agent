@@ -164,3 +164,33 @@ class Rules(unittest.IsolatedAsyncioTestCase):
         for phrase in ("le prix", "mon", "mon temps. Stop", "Mon temps", "temps et"):
             self.assertFalse(grounded_question(f"Ntango olobi «{phrase}», olingi koloba nini?", answer))
         self.assertFalse(grounded_question("Tu devrais le faire ?", answer))
+
+    async def test_resumed_before_playback_is_same_answer(self):
+        for s in ("Oui", "Oui", "Ma famille"):
+            await self.say(s)
+        self.call.turns[-1]["status"] = "interrupted"
+        await self.say("en parle souvent")
+        turn = self.call.turns[-1]
+        self.assertEqual(turn["continues"], 3)
+        self.assertEqual(turn["caller"]["text"], "en parle souvent")
+        self.assertEqual(self.call.answers["perception"]["text"], "Ma famille en parle souvent")
+        self.assertEqual(self.call.phase, "probe")
+
+    async def test_normal_barge_in_can_answer_audible_question(self):
+        for s in ("Oui", "Oui", "Ma famille"):
+            await self.say(s)
+        self.call.turns[-1].update(status="interrupted", agent={"at_ms": 500})
+        await self.say("Ils en parlent souvent.")
+        self.assertEqual(self.call.answers["probe"]["text"], "Ils en parlent souvent.")
+        self.assertEqual(self.call.phase, "influences")
+
+    async def test_spoken_correction_keeps_both_clauses(self):
+        for text in ("Oui", "Oui", "Na libota na ngai, on parle des vaccins"):
+            await self.say(text)
+        self.call.turns[-1].update(status="interrupted", agent={"at_ms": 500})
+        self.generate.side_effect = immediate_probe
+        correction = "Pardon, je voulais dire le trajet. Le centre ya santé ezali mosika."
+        self.assertEqual(await self.say(correction), PROBES["travel"])
+        self.assertEqual(self.call.answers["perception"]["text"], correction)
+        self.assertEqual(self.call.turns[-1]["corrects"], 3)
+        self.assertEqual(self.call.phase, "probe")

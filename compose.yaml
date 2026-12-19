@@ -14,5 +14,6 @@ services:
       GEMINI_MODEL: ${GEMINI_MODEL:-gemini-3.5-flash-lite}
       GEMINI_LIVE_TOPICS: ${GEMINI_LIVE_TOPICS:-1}
       OVERLAP_TURNS: ${OVERLAP_TURNS:-1}
+      REVIEW_TRANSCRIPTS: ${REVIEW_TRANSCRIPTS:-0}
     volumes:
       - ./calls:/app/calls
